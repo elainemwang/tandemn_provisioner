@@ -27,6 +27,11 @@ runcmd:
   # Install NVIDIA driver
   - echo "[$(date '+%Y-%m-%d %H:%M:%S')] Installing NVIDIA driver"
   - apt install -y nvidia-driver-535
+
+  # Install NVIDIA driver
+  - echo "[$(date '+%Y-%m-%d %H:%M:%S')] Installing NVIDIA cuda toolkit"
+  - apt install -y nvidia-cuda-toolkit
+
   
   # Clean up for AMI
   - echo "[$(date '+%Y-%m-%d %H:%M:%S')] Cleaning up for AMI creation"

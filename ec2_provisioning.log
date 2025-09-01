@@ -701,3 +701,117 @@ Unknown parameter in LaunchSpecification: "TagSpecifications", must be one of: S
 2025-08-21 22:15:56,444 - INFO - AWS credentials validated successfully
 2025-08-21 22:15:56,444 - INFO - Starting cleanup of 1 instances
 2025-08-21 22:15:56,445 - INFO - Terminating instance: i-0d32ee0fad9b51c48
+2025-08-31 19:20:51,330 - INFO - AWS credentials validated successfully
+2025-08-31 19:20:51,331 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 19:20:51,332 - INFO - Starting provisioning for instance: nvidia-ami-builder
+2025-08-31 19:20:52,487 - INFO - Waiting for instance i-0c237f2c313888680 to be running...
+2025-08-31 19:21:08,897 - INFO - Successfully provisioned on-demand instance nvidia-ami-builder (i-0c237f2c313888680)
+2025-08-31 19:21:08,899 - INFO - Instance nvidia-ami-builder completed successfully
+2025-08-31 19:21:08,899 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 21:55:53,430 - INFO - AWS credentials validated successfully
+2025-08-31 21:55:53,430 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 21:55:53,431 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 21:55:54,824 - INFO - Waiting for instance i-079f18781ee72ffd0 to be running...
+2025-08-31 21:56:11,718 - INFO - Successfully provisioned on-demand instance test-secrets (i-079f18781ee72ffd0)
+2025-08-31 21:56:11,719 - INFO - Instance test-secrets completed successfully
+2025-08-31 21:56:11,719 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 22:00:18,291 - INFO - AWS credentials validated successfully
+2025-08-31 22:00:18,292 - INFO - Starting cleanup of 1 instances
+2025-08-31 22:00:18,292 - INFO - Terminating instance: i-079f18781ee72ffd0
+2025-08-31 22:00:22,588 - INFO - AWS credentials validated successfully
+2025-08-31 22:00:22,588 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 22:00:22,588 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 22:00:23,846 - INFO - Waiting for instance i-03d21cd48f8d6a9b2 to be running...
+2025-08-31 22:00:40,070 - INFO - Successfully provisioned on-demand instance test-secrets (i-03d21cd48f8d6a9b2)
+2025-08-31 22:00:40,073 - INFO - Instance test-secrets completed successfully
+2025-08-31 22:00:40,074 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 22:05:27,024 - INFO - AWS credentials validated successfully
+2025-08-31 22:05:27,025 - INFO - Starting cleanup of 1 instances
+2025-08-31 22:05:27,025 - INFO - Terminating instance: i-03d21cd48f8d6a9b2
+2025-08-31 22:05:29,447 - INFO - AWS credentials validated successfully
+2025-08-31 22:05:29,447 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 22:05:29,447 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 22:05:30,717 - INFO - Waiting for instance i-0d8a902450f189811 to be running...
+2025-08-31 22:05:47,074 - INFO - Successfully provisioned on-demand instance test-secrets (i-0d8a902450f189811)
+2025-08-31 22:05:47,075 - INFO - Instance test-secrets completed successfully
+2025-08-31 22:05:47,075 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 22:10:47,596 - INFO - AWS credentials validated successfully
+2025-08-31 22:10:47,597 - INFO - Starting cleanup of 1 instances
+2025-08-31 22:10:47,598 - INFO - Terminating instance: i-0d8a902450f189811
+2025-08-31 22:10:50,784 - INFO - AWS credentials validated successfully
+2025-08-31 22:10:50,784 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 22:10:50,784 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 22:10:52,081 - INFO - Waiting for instance i-053fe544b4bf8fcaa to be running...
+2025-08-31 22:11:08,851 - INFO - Successfully provisioned on-demand instance test-secrets (i-053fe544b4bf8fcaa)
+2025-08-31 22:11:08,853 - INFO - Instance test-secrets completed successfully
+2025-08-31 22:11:08,853 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 22:16:02,493 - INFO - AWS credentials validated successfully
+2025-08-31 22:16:02,494 - INFO - Starting cleanup of 1 instances
+2025-08-31 22:16:02,495 - INFO - Terminating instance: i-053fe544b4bf8fcaa
+2025-08-31 22:16:04,719 - INFO - AWS credentials validated successfully
+2025-08-31 22:16:04,720 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 22:16:04,720 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 22:16:06,146 - INFO - Waiting for instance i-05db9c5e2216da2c7 to be running...
+2025-08-31 22:16:22,502 - INFO - Successfully provisioned on-demand instance test-secrets (i-05db9c5e2216da2c7)
+2025-08-31 22:16:22,504 - INFO - Instance test-secrets completed successfully
+2025-08-31 22:16:22,504 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 22:23:02,362 - INFO - AWS credentials validated successfully
+2025-08-31 22:23:02,363 - INFO - Starting cleanup of 1 instances
+2025-08-31 22:23:02,363 - INFO - Terminating instance: i-05db9c5e2216da2c7
+2025-08-31 22:29:38,760 - INFO - AWS credentials validated successfully
+2025-08-31 22:29:38,761 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 22:29:38,761 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 22:29:40,043 - INFO - Waiting for instance i-0bd6260a45799ef5a to be running...
+2025-08-31 22:29:56,348 - INFO - Successfully provisioned on-demand instance test-secrets (i-0bd6260a45799ef5a)
+2025-08-31 22:29:56,350 - INFO - Instance test-secrets completed successfully
+2025-08-31 22:29:56,350 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 22:43:39,597 - INFO - AWS credentials validated successfully
+2025-08-31 22:43:39,598 - INFO - Starting cleanup of 1 instances
+2025-08-31 22:43:39,599 - INFO - Terminating instance: i-0bd6260a45799ef5a
+2025-08-31 22:43:41,710 - INFO - AWS credentials validated successfully
+2025-08-31 22:43:41,710 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 22:43:41,710 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 22:43:43,252 - INFO - Waiting for instance i-05c4d838a93017ca7 to be running...
+2025-08-31 22:43:59,567 - INFO - Successfully provisioned on-demand instance test-secrets (i-05c4d838a93017ca7)
+2025-08-31 22:43:59,568 - INFO - Instance test-secrets completed successfully
+2025-08-31 22:43:59,568 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 22:58:38,276 - INFO - AWS credentials validated successfully
+2025-08-31 22:58:38,278 - INFO - Starting cleanup of 1 instances
+2025-08-31 22:58:38,278 - INFO - Terminating instance: i-05c4d838a93017ca7
+2025-08-31 22:58:43,119 - INFO - AWS credentials validated successfully
+2025-08-31 22:58:43,120 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 22:58:43,120 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 22:58:44,472 - INFO - Waiting for instance i-0102e1c669c0b80a3 to be running...
+2025-08-31 22:59:01,022 - INFO - Successfully provisioned on-demand instance test-secrets (i-0102e1c669c0b80a3)
+2025-08-31 22:59:01,023 - INFO - Instance test-secrets completed successfully
+2025-08-31 22:59:01,023 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 23:09:36,615 - INFO - AWS credentials validated successfully
+2025-08-31 23:09:36,617 - INFO - Starting cleanup of 1 instances
+2025-08-31 23:09:36,617 - INFO - Terminating instance: i-0102e1c669c0b80a3
+2025-08-31 23:09:39,862 - INFO - AWS credentials validated successfully
+2025-08-31 23:09:39,863 - INFO - Starting parallel provisioning of 1 instances
+2025-08-31 23:09:39,864 - INFO - Starting provisioning for instance: test-secrets
+2025-08-31 23:09:41,091 - INFO - Waiting for instance i-07bc5b5f0f5e151ef to be running...
+2025-08-31 23:09:57,703 - INFO - Successfully provisioned on-demand instance test-secrets (i-07bc5b5f0f5e151ef)
+2025-08-31 23:09:57,703 - INFO - Instance test-secrets completed successfully
+2025-08-31 23:09:57,703 - INFO - Provisioning completed. Successful: 1, Failed: 0
+2025-08-31 23:13:37,106 - INFO - AWS credentials validated successfully
+2025-08-31 23:13:37,107 - INFO - Starting parallel provisioning of 3 instances
+2025-08-31 23:13:37,108 - INFO - Starting provisioning for instance: test-secrets1
+2025-08-31 23:13:37,108 - INFO - Starting provisioning for instance: test-secrets2
+2025-08-31 23:13:37,111 - INFO - Starting provisioning for instance: test-secrets3
+2025-08-31 23:13:38,502 - INFO - Waiting for instance i-036dddc0ceb533e45 to be running...
+2025-08-31 23:13:38,576 - INFO - Waiting for instance i-08c799a59b396f8b6 to be running...
+2025-08-31 23:13:38,577 - INFO - Waiting for instance i-033f671e3900d49a3 to be running...
+2025-08-31 23:13:54,877 - INFO - Successfully provisioned on-demand instance test-secrets1 (i-08c799a59b396f8b6)
+2025-08-31 23:13:54,880 - INFO - Successfully provisioned on-demand instance test-secrets3 (i-036dddc0ceb533e45)
+2025-08-31 23:13:54,882 - INFO - Successfully provisioned on-demand instance test-secrets2 (i-033f671e3900d49a3)
+2025-08-31 23:13:54,882 - INFO - Instance test-secrets1 completed successfully
+2025-08-31 23:13:54,883 - INFO - Instance test-secrets3 completed successfully
+2025-08-31 23:13:54,883 - INFO - Instance test-secrets2 completed successfully
+2025-08-31 23:13:54,883 - INFO - Provisioning completed. Successful: 3, Failed: 0
+2025-08-31 23:27:42,181 - INFO - AWS credentials validated successfully
+2025-08-31 23:27:42,182 - INFO - Starting cleanup of 3 instances
+2025-08-31 23:27:42,182 - INFO - Terminating instance: i-08c799a59b396f8b6
+2025-08-31 23:27:42,183 - INFO - Terminating instance: i-036dddc0ceb533e45
+2025-08-31 23:27:42,186 - INFO - Terminating instance: i-033f671e3900d49a3

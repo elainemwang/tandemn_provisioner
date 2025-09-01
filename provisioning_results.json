@@ -1,9 +1,27 @@
 [
   {
-    "name": "test-secrets",
-    "instance_id": "i-0d32ee0fad9b51c48",
-    "public_ip": "3.236.20.35",
-    "private_ip": "172.31.79.254",
+    "name": "test-secrets1",
+    "instance_id": "i-08c799a59b396f8b6",
+    "public_ip": "13.222.40.48",
+    "private_ip": "172.31.73.59",
+    "state": "running",
+    "status": "success",
+    "instance_type": "on-demand"
+  },
+  {
+    "name": "test-secrets3",
+    "instance_id": "i-036dddc0ceb533e45",
+    "public_ip": "13.220.140.228",
+    "private_ip": "172.31.66.211",
+    "state": "running",
+    "status": "success",
+    "instance_type": "on-demand"
+  },
+  {
+    "name": "test-secrets2",
+    "instance_id": "i-033f671e3900d49a3",
+    "public_ip": "3.236.243.160",
+    "private_ip": "172.31.79.136",
     "state": "running",
     "status": "success",
     "instance_type": "on-demand"
